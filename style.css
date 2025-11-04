@@ -1,0 +1,21 @@
+form{
+    max-width: 500px;
+    padding: 20px;
+    border: 1px solid #123512;
+    border-radius: 8px; 
+    background-color: #fff;
+}
+form div{
+    margin-bottom: 15px;
+}
+label{
+    display:block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.circle-image {
+  width: 150px;       /* กำหนดความกว้าง (ตามต้องการ) */
+  height: 150px;      /* กำหนดความสูง (ต้องเท่ากับความกว้าง) */
+  border-radius: 50%; /* ทำให้เป็นวงกลม */
+  object-fit: cover;  /* ตัดส่วนเกินของภาพออก แต่ยังคงสัดส่วนเดิม */
+}
